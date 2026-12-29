@@ -33,13 +33,12 @@ Configured employee identity attributes in Microsoft Entra ID as part of a simul
 - Used group-based access management to demonstrate Role-Based Access Control (RBAC) and least-privilege access principles.
 
 **User Onboarding**
-<img width="1920" height="912" alt="01-entra-user-onboarding" src="https://github.com/user-attachments/assets/6d137f8a-e1c9-4702-aa49-5d89619c64dd" />
-
+![User Onboarding](./screenshots/01-entra-user-onboarding.png)
 
 
 
 **RBAC Security Group**
-<img width="1920" height="916" alt="02-entra-rbac-security-group" src="https://github.com/user-attachments/assets/d7e15f73-9a42-408d-a6eb-db7d0da67de7" />
+![RBAC Security Group](./screenshots/02-entra-rbac-security-group.png)
 
 
 
@@ -55,11 +54,11 @@ Investigated authentication activity and practiced managing user authentication 
 - Practiced the **Revoke sessions** action to invalidate existing authentication sessions.
 
 **Sign-in Log Audit**
-<img width="1920" height="917" alt="03-entra-signin-log-audit" src="https://github.com/user-attachments/assets/6787035f-c7b8-4fc0-918d-4b6e305e6100" />
+![Sign-in Log Audit](./screenshots/03-entra-signin-log-audit.png)
 
 
 **MFA Management & Troubleshooting**
-<img width="1920" height="919" alt="04-entra-mfa-reset" src="https://github.com/user-attachments/assets/eadbf320-fd5c-49a8-9191-6174a360e238" />
+![MFA Management & Troubleshooting](./screenshots/04-entra-mfa-reset.png)
 
 
 ### 3. IT Service Management & Incident Handling
@@ -83,11 +82,11 @@ Used Jira Service Management to simulate end-to-end IT support ticket workflows,
 | VPN/DNS Failure | Connectivity troubleshooting and Tier 2 escalation |
 
 **VPN/DNS Incident Escalation**
-<img width="1920" height="783" alt="05-jira-vpn-incident-escalation" src="https://github.com/user-attachments/assets/ed9c8fa2-9a3b-4a9e-85d6-6e1f219eabae" />
+![VPN/DNS Incident Escalation](./screenshots/05-jira-vpn-incident-escalation.png)
 
 
 **ITSM Ticket Queue**
-<img width="1917" height="922" alt="06-jira-itsm-ticket-queue" src="https://github.com/user-attachments/assets/5367e271-ef3d-4258-87fa-3c34bcce466c" />
+![ITSM Ticket Queue](./screenshots/06-jira-itsm-ticket-queue.png)
 
 
 ## Skills Demonstrated
