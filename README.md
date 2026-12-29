@@ -79,8 +79,8 @@ Used Jira Service Management to simulate end-to-end IT support ticket workflows,
 | Incident | Support Activity |
 |---|---|
 | Day 1 Employee Onboarding | Account provisioning and initial access support |
-| MFA / Account Lockout | Authentication troubleshooting and account recovery |
-| VPN / DNS Failure | Connectivity troubleshooting and Tier 2 escalation |
+| MFA/Account Lockout | Authentication troubleshooting and account recovery |
+| VPN/DNS Failure | Connectivity troubleshooting and Tier 2 escalation |
 
 **VPN/DNS Incident Escalation**
 <img width="1920" height="783" alt="05-jira-vpn-incident-escalation" src="https://github.com/user-attachments/assets/ed9c8fa2-9a3b-4a9e-85d6-6e1f219eabae" />
